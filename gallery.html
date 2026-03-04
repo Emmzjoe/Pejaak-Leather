@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PejaaK — Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav id="nb">
+    <button class="nm" aria-label="Menu"><span></span><span></span><span></span></button>
+    <a href="index.html" class="nc"><span class="nb">PEJAAK</span></a>
+    <a href="#" class="ncart" id="cartToggle"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ncart-badge" id="cartBadge"></span></a>
+  </nav>
+
+  <div class="menu-overlay" id="menuOverlay"></div>
+  <div class="menu" id="menu">
+    <div class="menu-head">
+      <span>PejaaK</span>
+      <button class="menu-close" id="menuClose" aria-label="Close menu"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/></svg></button>
+    </div>
+    <div class="menu-nav">
+      <a href="#" class="menu-parent" data-sub="mens-sub">Mens Category <svg class="chev" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="menu-sub" id="mens-sub">
+        <a href="#">Shop All - Mens</a>
+        <a href="#">Men's Leather Bags</a>
+        <a href="#">Men's Wallets</a>
+        <a href="#">Men's Leather Belts</a>
+      </div>
+      <a href="#" class="menu-parent" data-sub="womens-sub">Women Category <svg class="chev" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="menu-sub" id="womens-sub">
+        <a href="#">Shop All - Women</a>
+        <a href="#">Women's Leather Bags</a>
+        <a href="#">Women's Wallets</a>
+        <a href="#">Women's Leather Belts</a>
+      </div>
+      <a href="tailor-made.html">Tailor Made <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="academy.html">Academy <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="collection.html">Collection <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="gallery.html">Gallery <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="index.html#about">About <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="reviews.html">Reviews <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="menu-foot">
+      <a href="tel:+264816652152"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke-linecap="round" stroke-linejoin="round"/></svg>081 665 2152</a>
+      <a href="https://wa.me/264816652152"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke-linecap="round" stroke-linejoin="round"/></svg>WhatsApp</a>
+      <a href="https://instagram.com/pejaak_2019"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zM17.5 6.5h.01" stroke-linecap="round" stroke-linejoin="round"/></svg>@pejaak_2019</a>
+    </div>
+  </div>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-head">
+      <h3 class="cart-title">Your Cart (<span id="cartCount">0 items</span>)</h3>
+      <button class="cart-close" id="cartClose" aria-label="Close cart"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/></svg></button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total"><span>Total</span><span id="cartTotal">N$0</span></div>
+      <a class="cart-wa" id="cartWA" href="#" target="_blank"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke-linecap="round" stroke-linejoin="round"/></svg> Enquire via WhatsApp</a>
+    </div>
+  </div>
+
+  <section id="gallery" class="gal">
+    <div class="gal-head rv">
+      <h2 class="bst">Gallery</h2>
+      <p class="gal-sub">A glimpse into our craft and creations</p>
+    </div>
+    <div class="gal-grid">
+      <div class="gal-item"><img src="pejaak_2019/2026-01-28_18-32-43_UTC_1.jpg" alt="Dark leather tote bag" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2025-10-04_14-05-00_UTC_1.jpg" alt="Tan crossbody bag" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2025-05-28_06-24-31_UTC_1.jpg" alt="Cognac leather pouch" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2024-04-16_20-09-12_UTC.jpg" alt="Leather letter keychain" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2024-04-18_02-53-52_UTC.jpg" alt="Personalized leather clutch" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2025-07-16_02-45-12_UTC.jpg" alt="Cognac leather belt" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2024-05-01_09-33-59_UTC.jpg" alt="Cognac tote bag" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2024-04-04_02-28-20_UTC.jpg" alt="Black leather tote" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2025-03-13_19-29-08_UTC_1.jpg" alt="Open crossbody bag detail" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2024-04-16_20-12-45_UTC_1.jpg" alt="Leather key loops" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2026-01-28_18-38-54_UTC_1.jpg" alt="Handcrafted leather bag" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2025-08-02_11-03-10_UTC_1.jpg" alt="Leather goods" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2024-02-19_16-18-40_UTC.jpg" alt="Leather product" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2025-04-15_01-40-31_UTC_1.jpg" alt="Handmade leather piece" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2024-08-18_18-23-21_UTC.jpg" alt="Leather craftsmanship" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2026-02-09_17-49-21_UTC_1.jpg" alt="Latest leather creation" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2025-06-05_10-10-58_UTC_1.jpg" alt="Leather goods collection" loading="lazy"></div>
+      <div class="gal-item"><img src="pejaak_2019/2024-10-26_02-08-58_UTC.jpg" alt="Handcrafted leather item" loading="lazy"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="fi2">
+      <div class="ftop">
+        <div><p class="fbr">PejaaK</p><p class="fbd">Handcrafted leather goods from our workshop in Namibia. Made with care, built to last.</p></div>
+        <div class="fcol"><h4>Shop</h4><ul><li><a href="#">Tote Bags</a></li><li><a href="#">Crossbody</a></li><li><a href="#">Wallets</a></li><li><a href="#">Accessories</a></li></ul></div>
+        <div class="fcol"><h4>Company</h4><ul><li><a href="#">Our Story</a></li><li><a href="#">Custom Orders</a></li><li><a href="#">Corporate Gifts</a></li><li><a href="#">Leather Care</a></li></ul></div>
+        <div class="fcol"><h4>Contact</h4><ul><li><a href="tel:+264816652152">081 665 2152</a></li><li><a href="https://wa.me/264816652152">WhatsApp</a></li><li><a href="https://instagram.com/pejaak_2019">@pejaak_2019</a></li><li><a href="#">Windhoek, Namibia</a></li></ul></div>
+      </div>
+      <div class="fbot">
+        <span class="fcp">&copy; 2025 PejaaK Leather House</span>
+        <div class="fso">
+          <a href="https://instagram.com/pejaak_2019" aria-label="IG"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+          <a href="https://wa.me/264816652152" aria-label="WA"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+        </div>
+      </div>
+      <p class="fv">Matthew 6:33 &mdash; Seek the Kingdom of God first</p>
+    </div>
+  </footer>
+
+<script src="js/main.js"></script>
+<script>
+(function(){
+  const lb=document.createElement('div');lb.className='gal-lb';
+  lb.innerHTML='<button class="gal-lb-close" aria-label="Close">&times;</button><button class="gal-lb-prev" aria-label="Previous">&#8249;</button><img src="" alt=""><button class="gal-lb-next" aria-label="Next">&#8250;</button>';
+  document.body.appendChild(lb);
+  const lbImg=lb.querySelector('img'),items=[...document.querySelectorAll('.gal-item img')];
+  let idx=0;
+  function open(i){idx=i;lbImg.src=items[idx].src;lbImg.alt=items[idx].alt;lb.classList.add('active');document.body.style.overflow='hidden'}
+  function close(){lb.classList.remove('active');document.body.style.overflow=''}
+  function prev(){idx=(idx-1+items.length)%items.length;lbImg.src=items[idx].src;lbImg.alt=items[idx].alt}
+  function next(){idx=(idx+1)%items.length;lbImg.src=items[idx].src;lbImg.alt=items[idx].alt}
+  items.forEach((img,i)=>img.parentElement.addEventListener('click',()=>open(i)));
+  lb.querySelector('.gal-lb-close').addEventListener('click',close);
+  lb.querySelector('.gal-lb-prev').addEventListener('click',prev);
+  lb.querySelector('.gal-lb-next').addEventListener('click',next);
+  lb.addEventListener('click',e=>{if(e.target===lb)close()});
+  document.addEventListener('keydown',e=>{if(!lb.classList.contains('active'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')prev();if(e.key==='ArrowRight')next()});
+})();
+</script>
+</body></html>

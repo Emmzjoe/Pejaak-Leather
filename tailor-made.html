@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PejaaK — Tailor Made</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="nb">
+    <button class="nm" aria-label="Menu"><span></span><span></span><span></span></button>
+    <a href="index.html" class="nc"><span class="nb">PEJAAK</span></a>
+    <a href="#" class="ncart" id="cartToggle"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ncart-badge" id="cartBadge"></span></a>
+  </nav>
+
+  <div class="menu-overlay" id="menuOverlay"></div>
+  <div class="menu" id="menu">
+    <div class="menu-head">
+      <span>PejaaK</span>
+      <button class="menu-close" id="menuClose" aria-label="Close menu"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/></svg></button>
+    </div>
+    <div class="menu-nav">
+      <a href="#" class="menu-parent" data-sub="mens-sub">Mens Category <svg class="chev" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="menu-sub" id="mens-sub">
+        <a href="#">Shop All - Mens</a>
+        <a href="#">Men's Leather Bags</a>
+        <a href="#">Men's Wallets</a>
+        <a href="#">Men's Leather Belts</a>
+      </div>
+      <a href="#" class="menu-parent" data-sub="womens-sub">Women Category <svg class="chev" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="menu-sub" id="womens-sub">
+        <a href="#">Shop All - Women</a>
+        <a href="#">Women's Leather Bags</a>
+        <a href="#">Women's Wallets</a>
+        <a href="#">Women's Leather Belts</a>
+      </div>
+      <a href="tailor-made.html">Tailor Made <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="academy.html">Academy <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="collection.html">Collection <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="gallery.html">Gallery <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="index.html#about">About <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="reviews.html">Reviews <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="menu-foot">
+      <a href="tel:+264816652152"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke-linecap="round" stroke-linejoin="round"/></svg>081 665 2152</a>
+      <a href="https://wa.me/264816652152"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke-linecap="round" stroke-linejoin="round"/></svg>WhatsApp</a>
+      <a href="https://instagram.com/pejaak_2019"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zM17.5 6.5h.01" stroke-linecap="round" stroke-linejoin="round"/></svg>@pejaak_2019</a>
+    </div>
+  </div>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-head">
+      <h3 class="cart-title">Your Cart (<span id="cartCount">0 items</span>)</h3>
+      <button class="cart-close" id="cartClose" aria-label="Close cart"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/></svg></button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total"><span>Total</span><span id="cartTotal">N$0</span></div>
+      <a class="cart-wa" id="cartWA" href="#" target="_blank"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke-linecap="round" stroke-linejoin="round"/></svg> Enquire via WhatsApp</a>
+    </div>
+  </div>
+
+  <section id="tailor" class="tm">
+    <div class="tm-img"><img src="pejaak_2019/2023-09-07_16-22-25_UTC.jpg" alt="Custom leather crafting"></div>
+    <div class="tm-content rv">
+      <p class="fe">Tailor Made</p>
+      <h2 class="ft">Design your own <em>masterpiece</em></h2>
+      <p class="fd">Choose your product, pick your leather, select the perfect color, and add a personal touch. Your custom piece, handcrafted to order in Namibia.</p>
+      <p class="fn">Bags &middot; Wallets &middot; Pouches &middot; Accessories</p>
+      <button class="bd tm-open" type="button">Start Designing</button>
+    </div>
+  </section>
+
+  <div class="cfg-overlay" id="cfgOverlay"></div>
+  <div class="cfg" id="cfg">
+    <div class="cfg-head">
+      <div class="cfg-steps">
+        <span class="cfg-dot active" data-step="1">1</span>
+        <span class="cfg-line"></span>
+        <span class="cfg-dot" data-step="2">2</span>
+        <span class="cfg-line"></span>
+        <span class="cfg-dot" data-step="3">3</span>
+        <span class="cfg-line"></span>
+        <span class="cfg-dot" data-step="4">4</span>
+      </div>
+      <button class="cfg-close" id="cfgClose" aria-label="Close">
+        <svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="cfg-body">
+      <div class="cfg-step active" data-step="1">
+        <h3 class="cfg-title">Choose Your Product</h3>
+        <p class="cfg-sub">Select the type of leather piece you'd like to customize</p>
+        <div class="cfg-grid cfg-grid-4">
+          <div class="cfg-card" data-type="bags">
+            <div class="cfg-card-img"><img src="pejaak_2019/2023-11-08_21-28-08_UTC.jpg" alt="Bags"></div>
+            <span class="cfg-card-label">Bags</span>
+          </div>
+          <div class="cfg-card" data-type="wallets">
+            <div class="cfg-card-img"><img src="pejaak_2019/2023-04-18_05-07-39_UTC.jpg" alt="Wallets"></div>
+            <span class="cfg-card-label">Wallets &amp; Pouches</span>
+          </div>
+          <div class="cfg-card" data-type="accessories">
+            <div class="cfg-card-img"><img src="pejaak_2019/2024-10-09_20-15-13_UTC.jpg" alt="Accessories"></div>
+            <span class="cfg-card-label">Accessories</span>
+          </div>
+          <div class="cfg-card" data-type="custom">
+            <div class="cfg-card-img"><img src="pejaak_2019/2023-09-07_16-22-25_UTC.jpg" alt="Custom"></div>
+            <span class="cfg-card-label">Custom Request</span>
+          </div>
+        </div>
+      </div>
+      <div class="cfg-step" data-step="2">
+        <h3 class="cfg-title">Choose Your Style</h3>
+        <p class="cfg-sub">Select a design for your <span id="cfgTypeLabel">item</span></p>
+        <div class="cfg-grid cfg-grid-3" id="cfgStyles"></div>
+      </div>
+      <div class="cfg-step" data-step="3">
+        <h3 class="cfg-title">Customize Your Piece</h3>
+        <p class="cfg-sub">Pick your leather color and size</p>
+        <div class="cfg-customize">
+          <div class="cfg-preview">
+            <div class="cfg-preview-img" id="cfgPreviewImg"></div>
+          </div>
+          <div class="cfg-options">
+            <div class="cfg-group">
+              <label class="cfg-label">Leather Color</label>
+              <div class="cfg-swatches" id="cfgSwatches">
+                <button class="cfg-sw active" data-color="Honey" style="background:#D4A96E" title="Honey"></button>
+                <button class="cfg-sw" data-color="Savanna" style="background:#C8A87C" title="Savanna"></button>
+                <button class="cfg-sw" data-color="Caramel" style="background:#B5875A" title="Caramel"></button>
+                <button class="cfg-sw" data-color="Cognac" style="background:#8B6540" title="Cognac"></button>
+                <button class="cfg-sw" data-color="Wine" style="background:#722F37" title="Wine"></button>
+                <button class="cfg-sw" data-color="Mahogany" style="background:#6B4332" title="Mahogany"></button>
+                <button class="cfg-sw" data-color="Espresso" style="background:#4A3728" title="Espresso"></button>
+                <button class="cfg-sw" data-color="Noir" style="background:#2C1E14" title="Noir"></button>
+              </div>
+              <span class="cfg-color-name" id="cfgColorName">Honey</span>
+            </div>
+            <div class="cfg-group">
+              <label class="cfg-label">Size</label>
+              <div class="cfg-sizes" id="cfgSizes"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cfg-step" data-step="4">
+        <h3 class="cfg-title">Add Your Personal Touch</h3>
+        <p class="cfg-sub">Optional engraving and final review</p>
+        <div class="cfg-customize">
+          <div class="cfg-preview">
+            <div class="cfg-preview-img" id="cfgFinalPreview"></div>
+          </div>
+          <div class="cfg-options">
+            <div class="cfg-group">
+              <label class="cfg-label">Engraving Text <span class="cfg-optional">(optional)</span></label>
+              <input type="text" class="cfg-input" id="cfgEngrave" maxlength="20" placeholder="e.g. Loide, Mrs. K">
+              <span class="cfg-hint">Max 20 characters. Hand-stamped into the leather.</span>
+            </div>
+            <div class="cfg-group">
+              <label class="cfg-label">Font Style</label>
+              <div class="cfg-fonts">
+                <button class="cfg-font active" data-font="serif" type="button">Serif</button>
+                <button class="cfg-font" data-font="sans" type="button">Sans</button>
+                <button class="cfg-font" data-font="script" type="button">Script</button>
+              </div>
+            </div>
+            <div class="cfg-summary" id="cfgSummary"></div>
+            <button class="cfg-cart" id="cfgAddCart" type="button">
+              <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Add to Cart &mdash; <span id="cfgPrice">N$0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="cfg-nav">
+      <button class="cfg-back" id="cfgBack" type="button" style="display:none">Back</button>
+      <button class="cfg-next" id="cfgNext" type="button" disabled>Next Step</button>
+    </div>
+  </div>
+  <div class="cfg-toast" id="cfgToast"></div>
+
+  <footer>
+    <div class="fi2">
+      <div class="ftop">
+        <div><p class="fbr">PejaaK</p><p class="fbd">Handcrafted leather goods from our workshop in Namibia. Made with care, built to last.</p></div>
+        <div class="fcol"><h4>Shop</h4><ul><li><a href="#">Tote Bags</a></li><li><a href="#">Crossbody</a></li><li><a href="#">Wallets</a></li><li><a href="#">Accessories</a></li></ul></div>
+        <div class="fcol"><h4>Company</h4><ul><li><a href="#">Our Story</a></li><li><a href="#">Custom Orders</a></li><li><a href="#">Corporate Gifts</a></li><li><a href="#">Leather Care</a></li></ul></div>
+        <div class="fcol"><h4>Contact</h4><ul><li><a href="tel:+264816652152">081 665 2152</a></li><li><a href="https://wa.me/264816652152">WhatsApp</a></li><li><a href="https://instagram.com/pejaak_2019">@pejaak_2019</a></li><li><a href="#">Windhoek, Namibia</a></li></ul></div>
+      </div>
+      <div class="fbot">
+        <span class="fcp">&copy; 2025 PejaaK Leather House</span>
+        <div class="fso">
+          <a href="https://instagram.com/pejaak_2019" aria-label="IG"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+          <a href="https://wa.me/264816652152" aria-label="WA"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+        </div>
+      </div>
+      <p class="fv">Matthew 6:33 &mdash; Seek the Kingdom of God first</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    /* ── Tailor Made Configurator ── */
+    const svgIcons={
+      tote:'<path d="M6 12V6a2 2 0 012-2h32a2 2 0 012 2v6M4 12h40v28a2 2 0 01-2 2H6a2 2 0 01-2-2V12zM16 4v-0M32 4v-0M14 8a4 4 0 008 0M26 8a4 4 0 008 0"/>',
+      crossbody:'<path d="M8 14h32a2 2 0 012 2v20a2 2 0 01-2 2H8a2 2 0 01-2-2V16a2 2 0 012-2zM6 20h36M16 14V8M32 14V8"/><path d="M6 18L38 6" stroke-dasharray="2 3"/>',
+      satchel:'<path d="M6 16h36a2 2 0 012 2v20a2 2 0 01-2 2H6a2 2 0 01-2-2V18a2 2 0 012-2zM16 16V10a8 8 0 0116 0v6"/><rect x="18" y="24" width="12" height="8" rx="1"/><path d="M24 24v-4"/>',
+      messenger:'<path d="M4 14h40v24a2 2 0 01-2 2H6a2 2 0 01-2-2V14z"/><path d="M4 14l6-6h28l6 6"/><path d="M14 22h20v10H14z"/><path d="M4 20L44 10" stroke-dasharray="2 3"/>',
+      bucket:'<path d="M12 10h24l4 30H8L12 10z"/><ellipse cx="24" cy="10" rx="12" ry="4"/><path d="M16 10c0-4 3.6-7 8-7s8 3 8 7"/>',
+      backpack:'<path d="M10 16v22a2 2 0 002 2h24a2 2 0 002-2V16"/><path d="M10 16a14 14 0 0128 0"/><rect x="16" y="24" width="16" height="10" rx="1"/><path d="M20 8v-2a4 4 0 018 0v2"/>',
+      clutch:'<path d="M6 16h36a2 2 0 012 2v16a2 2 0 01-2 2H6a2 2 0 01-2-2V18a2 2 0 012-2z"/><path d="M4 22h40"/><circle cx="36" cy="28" r="2"/>',
+      hobo:'<path d="M8 40c0-16 4-30 16-30s16 14 16 30"/><path d="M8 40h32a2 2 0 002-2V34a2 2 0 00-2-2H8a2 2 0 00-2 2v4a2 2 0 002 2z"/><path d="M14 10c0-4 4.5-7 10-7s10 3 10 7"/>',
+      bifold:'<path d="M4 12h40v24H4z"/><path d="M24 12v24"/><path d="M28 18h12M28 24h12M28 30h8"/><path d="M8 18h12M8 24h12"/>',
+      cardholder:'<path d="M8 14h32a2 2 0 012 2v16a2 2 0 01-2 2H8a2 2 0 01-2-2V16a2 2 0 012-2z"/><path d="M6 22h36"/><path d="M12 28h8M12 32h5"/>',
+      walletpouch:'<path d="M6 12h36a2 2 0 012 2v20a2 2 0 01-2 2H6a2 2 0 01-2-2V14a2 2 0 012-2z"/><path d="M44 22h-8a4 4 0 000 8h8"/><circle cx="38" cy="26" r="1.5"/>',
+      coinpurse:'<path d="M10 18a14 14 0 1028 0"/><path d="M10 18h28"/><path d="M18 18v-4a6 6 0 0112 0v4"/><path d="M10 18v16a2 2 0 002 2h24a2 2 0 002-2V18"/>',
+      phonewallet:'<path d="M12 6h24a2 2 0 012 2v32a2 2 0 01-2 2H12a2 2 0 01-2-2V8a2 2 0 012-2z"/><path d="M10 14h28"/><path d="M10 34h28"/><circle cx="24" cy="38" r="1.5"/><path d="M20 10h8"/>',
+      watchstrap:'<path d="M18 4h12v8H18zM18 36h12v8H18z"/><rect x="14" y="12" width="20" height="24" rx="4"/><circle cx="24" cy="24" r="7"/><path d="M24 20v4l3 2"/><path d="M18 4h12M18 44h12"/>',
+      journal:'<path d="M10 4h28a2 2 0 012 2v36a2 2 0 01-2 2H10a2 2 0 01-2-2V6a2 2 0 012-2z"/><path d="M16 4v40"/><path d="M22 16h12M22 22h12M22 28h8"/>',
+      belt:'<path d="M2 22h44v4H2z"/><rect x="6" y="18" width="12" height="12" rx="1"/><path d="M12 22v4"/><circle cx="12" cy="24" r="1"/><path d="M22 24h2M28 24h2M34 24h2M40 24h2"/>',
+      keyring:'<circle cx="24" cy="16" r="10"/><circle cx="24" cy="16" r="5"/><path d="M24 26v14"/><path d="M20 34h8M20 38h8"/>',
+      laptopsleeve:'<path d="M6 8h36a2 2 0 012 2v28a2 2 0 01-2 2H6a2 2 0 01-2-2V10a2 2 0 012-2z"/><path d="M4 14h40"/><rect x="14" y="20" width="20" height="14" rx="1"/><path d="M20 34v4h8v-4"/>'
+    };
+    const tmData={
+      bags:{label:'Bag',styles:[
+        {id:'tote',name:'Tote',price:1200,img:'pejaak_2019/2023-03-30_08-38-13_UTC.jpg',svg:svgIcons.tote,sizes:['Small','Medium','Large']},
+        {id:'crossbody',name:'Crossbody',price:950,img:'pejaak_2019/2025-03-02_18-49-01_UTC_1.jpg',svg:svgIcons.crossbody,sizes:['Standard']},
+        {id:'satchel',name:'Satchel',price:1100,img:'pejaak_2019/2023-11-08_21-28-08_UTC.jpg',svg:svgIcons.satchel,sizes:['Small','Medium']},
+        {id:'messenger',name:'Messenger',price:1400,img:'pejaak_2019/2024-08-18_18-18-36_UTC.jpg',svg:svgIcons.messenger,sizes:['Medium','Large']},
+        {id:'bucket',name:'Bucket Bag',price:1000,img:'pejaak_2019/2023-03-11_16-17-24_UTC.jpg',svg:svgIcons.bucket,sizes:['Small','Medium']},
+        {id:'backpack',name:'Backpack',price:1500,img:'pejaak_2019/2023-11-08_21-33-26_UTC.jpg',svg:svgIcons.backpack,sizes:['Standard']},
+        {id:'clutch',name:'Clutch',price:650,img:'pejaak_2019/2023-09-07_16-01-10_UTC.jpg',svg:svgIcons.clutch,sizes:['Standard']},
+        {id:'hobo',name:'Hobo Bag',price:1300,img:'pejaak_2019/2023-04-18_18-23-09_UTC.jpg',svg:svgIcons.hobo,sizes:['Medium','Large']}
+      ]},
+      wallets:{label:'Wallet',styles:[
+        {id:'bifold',name:'Bifold Wallet',price:450,img:'pejaak_2019/2023-04-18_05-07-39_UTC.jpg',svg:svgIcons.bifold,sizes:['Standard']},
+        {id:'cardholder',name:'Card Holder',price:350,img:'pejaak_2019/2023-12-11_10-09-56_UTC.jpg',svg:svgIcons.cardholder,sizes:['Standard']},
+        {id:'walletpouch',name:'Wallet Pouch',price:500,img:'pejaak_2019/2023-04-18_05-07-39_UTC.jpg',svg:svgIcons.walletpouch,sizes:['Standard']},
+        {id:'coinpurse',name:'Coin Purse',price:280,img:'pejaak_2019/2023-08-16_03-36-47_UTC.jpg',svg:svgIcons.coinpurse,sizes:['Small']},
+        {id:'phonewallet',name:'Phone Wallet',price:550,img:'pejaak_2019/2023-12-11_11-08-03_UTC.jpg',svg:svgIcons.phonewallet,sizes:['Standard']}
+      ]},
+      accessories:{label:'Accessory',styles:[
+        {id:'watchstrap',name:'Watch Strap',price:280,img:'pejaak_2019/2024-10-09_20-15-13_UTC.jpg',svg:svgIcons.watchstrap,sizes:['18mm','20mm','22mm']},
+        {id:'journal',name:'Journal Cover',price:750,img:'pejaak_2019/2023-12-11_11-08-03_UTC.jpg',svg:svgIcons.journal,sizes:['A5','A4']},
+        {id:'belt',name:'Belt',price:550,img:'pejaak_2019/2023-11-08_21-28-08_UTC.jpg',svg:svgIcons.belt,sizes:['S (28-32)','M (32-36)','L (36-40)','XL (40-44)']},
+        {id:'keyring',name:'Keyring',price:180,img:'pejaak_2019/2023-09-07_16-01-10_UTC.jpg',svg:svgIcons.keyring,sizes:['One Size']},
+        {id:'laptopsleeve',name:'Laptop Sleeve',price:850,img:'pejaak_2019/2023-12-11_11-08-03_UTC.jpg',svg:svgIcons.laptopsleeve,sizes:['13"','15"','16"']}
+      ]},
+      custom:{label:'Custom Piece',styles:[]}
+    };
+    const cfgState={step:1,type:null,style:null,color:'Honey',size:null,engrave:'',font:'serif',customNote:''};
+    const cfgEl=document.getElementById('cfg');
+    const cfgOverlay=document.getElementById('cfgOverlay');
+
+    /* ── Configurator ── */
+    function openCfg(){cfgEl.classList.add('open');cfgOverlay.classList.add('open');document.body.style.overflow='hidden'}
+    function closeCfg(){cfgEl.classList.remove('open');cfgOverlay.classList.remove('open');document.body.style.overflow=''}
+
+    function goToStep(n){
+      cfgState.step=n;
+      document.querySelectorAll('.cfg-step').forEach(s=>s.classList.remove('active'));
+      document.querySelector('.cfg-step[data-step="'+n+'"]').classList.add('active');
+      document.querySelectorAll('.cfg-dot').forEach(d=>{
+        const ds=parseInt(d.dataset.step);
+        d.classList.toggle('active',ds===n);d.classList.toggle('done',ds<n);
+      });
+      document.querySelectorAll('.cfg-line').forEach((l,i)=>{l.classList.toggle('done',i+1<n)});
+      document.getElementById('cfgBack').style.display=n===1?'none':'';
+      const nextBtn=document.getElementById('cfgNext');
+      nextBtn.style.display=n===4?'none':'';
+      nextBtn.disabled=false;
+      if(n===2){if(cfgState.type==='custom'){populateCustomStep()}else{populateStyles()}}
+      if(n===3)populateCustomize();
+      if(n===4)populateSummary();
+    }
+
+    function populateStyles(){
+      const c=document.getElementById('cfgStyles');
+      const td=tmData[cfgState.type];
+      document.getElementById('cfgTypeLabel').textContent=td.label.toLowerCase();
+      c.className='cfg-grid-icons';
+      c.innerHTML=td.styles.map(s=>'<div class="cfg-icon'+(cfgState.style&&cfgState.style.id===s.id?' selected':'')+'" data-sid="'+s.id+'"><svg viewBox="0 0 48 48">'+s.svg+'</svg><span>'+s.name+'</span><small>N$'+s.price+'</small></div>').join('');
+      c.querySelectorAll('.cfg-icon').forEach(card=>{
+        card.addEventListener('click',()=>{
+          c.querySelectorAll('.cfg-icon').forEach(x=>x.classList.remove('selected'));
+          card.classList.add('selected');
+          cfgState.style=td.styles.find(s=>s.id===card.dataset.sid);
+          document.getElementById('cfgNext').disabled=false;
+        });
+      });
+      if(!cfgState.style)document.getElementById('cfgNext').disabled=true;
+    }
+
+    function populateCustomStep(){
+      const c=document.getElementById('cfgStyles');
+      document.getElementById('cfgTypeLabel').textContent='custom piece';
+      c.className='cfg-grid cfg-grid-3';
+      c.innerHTML='<div style="grid-column:1/-1"><div class="cfg-group"><label class="cfg-label">Describe Your Dream Piece</label><textarea class="cfg-textarea" id="cfgCustomNote" placeholder="Tell us what you\'d like — type of item, dimensions, features, inspiration...">'+cfgState.customNote+'</textarea><span class="cfg-hint">Be as detailed as you like. We\'ll get back to you with a quote.</span></div></div>';
+      document.getElementById('cfgCustomNote').addEventListener('input',e=>{cfgState.customNote=e.target.value;document.getElementById('cfgNext').disabled=!e.target.value.trim()});
+      document.getElementById('cfgNext').disabled=!cfgState.customNote.trim();
+      cfgState.style={id:'custom',name:'Custom Piece',price:0,img:'pejaak_2019/2023-09-07_16-22-25_UTC.jpg',sizes:['Custom']};
+    }
+
+    function populateCustomize(){
+      const sizes=document.getElementById('cfgSizes');
+      sizes.innerHTML=cfgState.style.sizes.map((s,i)=>'<button class="cfg-size'+(i===0?' active':'')+'" data-size="'+s+'" type="button">'+s+'</button>').join('');
+      if(!cfgState.size)cfgState.size=cfgState.style.sizes[0];
+      document.getElementById('cfgPreviewImg').innerHTML='<img src="'+cfgState.style.img+'" alt="'+cfgState.style.name+'">';
+      sizes.querySelectorAll('.cfg-size').forEach(btn=>{
+        btn.addEventListener('click',()=>{
+          sizes.querySelectorAll('.cfg-size').forEach(b=>b.classList.remove('active'));
+          btn.classList.add('active');cfgState.size=btn.dataset.size;
+        });
+      });
+    }
+
+    function populateSummary(){
+      document.getElementById('cfgFinalPreview').innerHTML='<img src="'+cfgState.style.img+'" alt="'+cfgState.style.name+'">';
+      const isCustom=cfgState.type==='custom';
+      const price=isCustom?0:cfgState.style.price+(cfgState.engrave?50:0);
+      const rows=[
+        ['Product',tmData[cfgState.type].label],
+        ['Style',cfgState.style.name],
+        ['Leather',cfgState.color],
+        ['Size',cfgState.size],
+        ['Engraving',cfgState.engrave||'None'],
+        ['Total',isCustom?'Quote on request':'N$'+price]
+      ];
+      document.getElementById('cfgSummary').innerHTML=rows.map(r=>'<div class="cfg-sum-row"><span>'+r[0]+'</span><span>'+r[1]+'</span></div>').join('');
+      document.getElementById('cfgPrice').textContent=isCustom?'Request Quote':'N$'+price;
+      document.getElementById('cfgAddCart').querySelector('svg').nextSibling.textContent=isCustom?' Request Quote \u2014 ':'Add to Cart \u2014 ';
+    }
+
+    function showToast(msg){
+      const t=document.getElementById('cfgToast');t.textContent=msg;t.classList.add('show');
+      setTimeout(()=>t.classList.remove('show'),3000);
+    }
+
+    document.querySelector('.tm-open').addEventListener('click',()=>{cfgState.step=1;cfgState.type=null;cfgState.style=null;cfgState.size=null;cfgState.engrave='';cfgState.customNote='';document.querySelectorAll('.cfg-step[data-step="1"] .cfg-card').forEach(c=>c.classList.remove('selected'));goToStep(1);openCfg()});
+    document.getElementById('cfgClose').addEventListener('click',closeCfg);
+    cfgOverlay.addEventListener('click',closeCfg);
+
+    document.getElementById('cfgNext').addEventListener('click',()=>{
+      if(cfgState.step===1&&!cfgState.type)return;
+      if(cfgState.step===2&&!cfgState.style)return;
+      goToStep(cfgState.step+1);
+    });
+    document.getElementById('cfgBack').addEventListener('click',()=>{goToStep(cfgState.step-1)});
+
+    document.querySelectorAll('.cfg-step[data-step="1"] .cfg-card').forEach(card=>{
+      card.addEventListener('click',()=>{
+        document.querySelectorAll('.cfg-step[data-step="1"] .cfg-card').forEach(c=>c.classList.remove('selected'));
+        card.classList.add('selected');cfgState.type=card.dataset.type;cfgState.style=null;cfgState.size=null;
+        document.getElementById('cfgNext').disabled=false;
+      });
+    });
+
+    document.getElementById('cfgSwatches').addEventListener('click',e=>{
+      const sw=e.target.closest('.cfg-sw');if(!sw)return;
+      document.querySelectorAll('.cfg-sw').forEach(s=>s.classList.remove('active'));
+      sw.classList.add('active');cfgState.color=sw.dataset.color;
+      document.getElementById('cfgColorName').textContent=sw.dataset.color;
+    });
+
+    document.getElementById('cfgEngrave').addEventListener('input',e=>{cfgState.engrave=e.target.value;if(cfgState.step===4)populateSummary()});
+
+    document.querySelectorAll('.cfg-font').forEach(btn=>{
+      btn.addEventListener('click',()=>{
+        document.querySelectorAll('.cfg-font').forEach(b=>b.classList.remove('active'));
+        btn.classList.add('active');cfgState.font=btn.dataset.font;
+      });
+    });
+
+    document.getElementById('cfgAddCart').addEventListener('click',()=>{
+      const isCustom=cfgState.type==='custom';
+      closeCfg();
+      if(isCustom){
+        showToast('Quote requested! We\'ll contact you about your custom piece.');
+      }else{
+        const price=cfgState.style.price+(cfgState.engrave?50:0);
+        addToCart({type:tmData[cfgState.type].label,style:cfgState.style.name,color:cfgState.color,size:cfgState.size,engrave:cfgState.engrave,font:cfgState.font,price:price,img:cfgState.style.img});
+        showToast('Added to cart! Your '+cfgState.style.name+' in '+cfgState.color+' leather.');
+      }
+    });
+  </script>
+</body>
+</html>
